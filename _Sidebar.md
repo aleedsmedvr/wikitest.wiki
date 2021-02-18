@@ -1,4 +1,3 @@
-Ln1
-Ln2
-Ln3
-Ln4
+### Shortucts 
+
+* [Offtopic](https://github.com/aleedsmedvr/wikitest/wiki/Offtopic)
