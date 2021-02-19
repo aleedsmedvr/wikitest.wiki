@@ -1,4 +1,4 @@
-# CONTENT
+# WIKI CONTENTS
 # [Getting Started](https://github.com/aleedsmedvr/wikitest/wiki/GettingStarted)
  
 Text
