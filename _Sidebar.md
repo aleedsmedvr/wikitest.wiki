@@ -1,5 +1,5 @@
 # Shortcuts
-# [GettingStarted](https://github.com/aleedsmedvr/wikitest/wiki/GettingStarted)
+# [Getting Started](https://github.com/aleedsmedvr/wikitest/wiki/GettingStarted)
  
 Text
 
