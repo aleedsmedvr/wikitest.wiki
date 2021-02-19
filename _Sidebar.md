@@ -1,4 +1,4 @@
-# Shortcuts
+# CONTENT
 # [Getting Started](https://github.com/aleedsmedvr/wikitest/wiki/GettingStarted)
  
 Text
